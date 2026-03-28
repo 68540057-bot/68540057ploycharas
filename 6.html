@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ตารางสูตรคูณ</title>
+</head>
+<body>
+
+    <h2>โปรแกรมตารางสูตรคูณ (5 - 18)</h2>
+
+    <label>กรอกตัวเลข: </label>
+    <input type="number" id="num">
+    <button onclick="showTable()">แสดงผล</button>
+
+    <div id="result"></div>
+
+    <script>
+        function showTable() {
+            let n = document.getElementById("num").value;
+            let output = "";
+
+            for (let i = 5; i <= 18; i++) {
+                output += n + " x " + i + " = " + (n * i) + "<br>";
+            }
+
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="time" placeholder="12:30:45">
+<button onclick="convertTime()">แปลง</button>
+
+<p id="result"></p>
+
+<script>
+function convertTime() {
+  let t = document.getElementById("time").value.split(":");
+
+  let result = t[0] + " ชั่วโมง " + t[1] + " นาที " + t[2] + " วินาที";
+
+  document.getElementById("result").innerHTML = result;
+}
+</script>
+
+</body>
+</html>
